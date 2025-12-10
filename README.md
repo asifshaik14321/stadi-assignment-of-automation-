@@ -1,0 +1,1 @@
+# stadi-assignment-of-automation-
